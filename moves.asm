@@ -1,3 +1,4 @@
+; GitHub: https://github.com/javedfatimaa/COAL-Chess-Trainer-Fall2026
 ; ============================================================
 ; moves.asm - validation, execution, history recording
 ; ============================================================
